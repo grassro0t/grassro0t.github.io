@@ -5,7 +5,7 @@ date: 2026-10-23T12:00:00+08:00
 draft: false   # true=草稿，构建默认忽略
 tags: ["岗位方向", "目标公司"]
 categories: ["面试八股"]
-summary: "聚焦如何面对实际业务设计架构和解决相关问题。"
+summary: "介绍了一下C++的相关岗位和方向。"
 toc: true
 comments: true
 description: "C++岗位方向与目标公司"
